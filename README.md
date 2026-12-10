@@ -25,7 +25,7 @@ int main()
 char text[100];
 int shift, i;
 
-```
+
 printf("Enter the message: ");
 scanf("%s", text);
 
